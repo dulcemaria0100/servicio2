@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Espacio de Apoyo y Orientación</title>
+    <style>
+        /* Estilos Generales - Paleta Femenina Clara y Moderna */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Arial, helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #fcf8ff; /* Fondo lila/blanco pastel muy suave */
+            color: #4a3e56; /* Texto morado oscuro para excelente lectura */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 24px;
+        }
+
+        /* Contenedor de la Tarjeta Principal */
+        .container {
+            background-color: #ffffff; /* Bloque blanco limpio */
+            border-radius: 16px;
+            box-shadow: 0 8px 24px rgba(224, 180, 210, 0.2);
+            width: 100%;
+            max-width: 650px;
+            padding: 40px;
+            border-top: 8px solid #ff85a1; /* Borde superior rosa pastel */
+            position: relative;
+        }
+
+        /* Botón de Regresar al inicio */
+        .btn-back {
+            display: inline-flex;
+            align-items: center;
+            color: #b388eb; /* Color lila pastel */
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 25px;
+            transition: color 0.2s;
+        }
+
+        .btn-back:hover {
+            color: #ff85a1; /* Cambia a rosa al pasar el mouse */
+        }
+
+        .btn-back svg {
+            margin-right: 6px;
+            fill: currentColor;
+        }
+
+        /* Títulos y Subtítulos */
+        h1 {
+            color: #5c4b69; /* Morado elegante */
+            margin-bottom: 12px;
+            font-size: 26px;
+            text-align: center;
+        }
+
+        p.subtitle {
+            color: #6c5d77;
+            margin-bottom: 35px;
+            font-size: 15px;
+            line-height: 1.5;
+            text-align: center;
+        }
+
+        /* Grupos del Formulario */
+        .form-group {
+            margin-bottom: 24px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #6a5874;
+            font-size: 14px;
+        }
+
+        /* Elementos de Entrada Ovalados */
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 14px;
+            border: 2px solid #ffd3ec; /* Borde rosa suave */
+            border-radius: 20px; /* Estilo ovalado y suave */
+            font-size: 15px;
+            background-color: #fdfbff;
+            color: #4a3e56;
+            outline: none;
+            transition: all 0.25s ease;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            border-color: #b388eb; /* Cambia a lila dulce al enfocar */
+            box-shadow: 0 0 0 3px rgba(179, 136, 235, 0.15);
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 130px;
+            border-radius: 16px;
+        }
+
+        /* Botón de Enviar (Degradado de Rosas Pastel) */
+        .btn-submit {
+            background: linear-gradient(to right, #ff85a1, #ff9ebb);
+            color: white;
+            border: none;
+            padding: 16px 20px;
+            font-size: 15px;
+            font-weight: bold;
+            border-radius: 20px;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.2s;
+            margin-top: 10px;
+            box-shadow: 0 4px 12px rgba(255, 133, 161, 0.3);
+        }
+
+        .btn-submit:hover {
+            transform: scale(1.01);
+            box-shadow: 0 6px 16px rgba(255, 133, 161, 0.4);
+        }
+
+        /* Aviso de Confidencialidad Inferior */
+        .confidential-notice {
+            background-color: #fff0f9; /* Fondo rosa pálido muy tierno */
+            border: 1px solid #ffd3ec;
+            border-radius: 12px;
+            padding: 14px;
+            margin-top: 30px;
+            text-align: center;
+            font-size: 13px;
+            color: #6c5d77;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <a href="dulce.html" class="btn-back">
+            <svg width="14" height="14" viewBox="0 0 24 24">
+                <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>
+            </svg>
+            Volver al inicio
+        </a>
+
+        <h1>Centro de Apoyo y Orientación</h1>
+        <p class="subtitle">Si necesitas ayuda, asesoramiento o quieres compartir de forma segura tus dudas acerca de la drogadicción, escríbenos. Estamos listos para escucharte y ayudarte.</p>
+
+        <form id="form-contacto-drogadiccion">
+            <div class="form-group">
+                <label for="name">Nombre (Puedes usar un pseudónimo o dejarlo anónimo)</label>
+                <input type="text" id="name" name="name" placeholder="Tu nombre o anónimo" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Correo Electrónico de Contacto</label>
+                <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="help-type">¿Qué tipo de orientación necesitas?</label>
+                <select id="help-type" name="help-type" required>
+                    <option value="" disabled selected>Selecciona una opción</option>
+                    <option value="personal">Información para uso personal</option>
+                    <option value="familiar">Ayuda para un familiar o amigo</option>
+                    <option value="psicologica">Solicitud de Orientación Psicológica</option>
+                    <option value="centros">Consulta sobre Centros de Rehabilitación</option>
+                    <option value="otra">Otras dudas o consultas generales</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Cuéntanos tu situación con total confianza</label>
+                <textarea id="message" name="message" placeholder="Escribe aquí tu mensaje o inquietud..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Enviar Mensaje de Solicitud</button>
+        </form>
+
+        <div id="mensaje-reporte-exito" style="display: none; text-align: center; margin-top: 20px; padding: 20px; background-color: #fff0f9; border: 2px solid #ff85a1; border-radius: 16px;">
+            <h3 style="color: #ff85a1; font-weight: bold;">¡Tu mensaje ha sido enviado con éxito!</h3>
+            <p style="color: #6c5d77; font-size: 14px; margin-top: 8px;">Gracias por tu confianza. Tu solicitud ha sido recibida correctamente. Nos comunicaremos contigo de manera sumamente discreta muy pronto.</p>
+        </div>
+
+        <div class="confidential-notice">
+            <strong>AVISO DE CONFIDENCIALIDAD:</strong> Toda la información enviada mediante esta tarjeta es completamente privada y protegida. Este es un espacio seguro y libre de prejuicios.
+        </div>
+    </div>
+
+    <script>
+        // Controla el envío para ocultar el formulario de forma limpia y mostrar la tarjeta de éxito directamente
+        document.getElementById('form-contacto-drogadiccion').addEventListener('submit', function(event) {
+            event.preventDefault(); // Detiene la recarga automática de la página
+            this.style.display = 'none'; // Oculta todos los campos de entrada suavemente
+            document.getElementById('mensaje-reporte-exito').style.display = 'block'; // Activa la visualización del bloque de éxito
+        });
+    </script>
+</body>
+</html>
